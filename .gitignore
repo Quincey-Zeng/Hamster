@@ -1,0 +1,21 @@
+# Build and local deployment files
+.DS_Store
+*.pem
+*.key
+.env
+*.o
+*.a
+*.so
+*.dylib
+*.log
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+libsecp256k1-prefix/
+build/
+.libs/
+.deps/
+autom4te.cache/
+results/
+ecs_instance_list_*.csv
+hotstuff-sec*.conf
